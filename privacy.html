@@ -168,7 +168,7 @@
         <li><strong>Données d'identité</strong> : prénom (facultatif), et adresse e-mail si vous vous connectez avec Apple</li>
         <li><strong>Photos de visage</strong> : prises pour l'analyse (face, profils, trois-quarts)</li>
         <li><strong>Photos de produits</strong> : celles que vous scannez</li>
-        <li><strong>Profil</strong> : genre, tranche d'âge, type de peau, objectifs et réponses au questionnaire</li>
+        <li><strong>Profil</strong> : genre, type de peau, objectifs et réponses au questionnaire, ainsi que votre tranche d'âge si vous l'avez indiquée (demandée uniquement avant la version 1.0.5)</li>
         <li><strong>Résultats d'analyse</strong> : scores, type de peau et état cutané estimés (données de santé apparente)</li>
         <li><strong>Données d'usage</strong> : historique du coach, programmes, progression</li>
         <li><strong>Données techniques</strong> : identifiant d'appareil aléatoire, token de notification, version de l'app, langue</li>
@@ -203,7 +203,7 @@
       <h2>Données biométriques et photos</h2>
       <p>Vos photos de visage sont traitées comme des données sensibles (Article 9 RGPD). Elles sont :</p>
       <ul>
-        <li>Envoyées à Google (API Gemini), avec votre genre, votre tranche d'âge, votre type de peau et vos objectifs, pour produire l'analyse</li>
+        <li>Envoyées à Google (API Gemini), avec votre genre, votre type de peau, vos objectifs et, si vous l'avez indiquée, votre tranche d'âge, pour produire l'analyse</li>
         <li>Enregistrées chez notre hébergeur (Supabase), dans un espace privé lié à votre compte, chiffrées en transit et au repos (AES-256)</li>
         <li>Gardées aussi sur votre téléphone, pour comparer avant et après</li>
         <li>Jamais vendues, jamais publiées, jamais partagées à des fins publicitaires</li>
